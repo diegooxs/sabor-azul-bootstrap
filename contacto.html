@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Sabor Azul</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary-custom shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="logo.png" alt="Logo" width="45" height="45" class="me-2 rounded-circle bg-white p-1">
+            <div>
+                <h1 class="h5 mb-0 fw-bold">Sabor Azul</h1>
+                <small class="text-light opacity-75" style="font-size: 0.75rem;">Alta Cocina & Experiencias</small>
+            </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuNavegacion">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item me-3 d-flex align-items-center">
+                    <a class="nav-link position-relative text-white" href="#" id="iconoCarrito" style="cursor: pointer;"
+                       data-bs-toggle="offcanvas" data-bs-target="#carritoOffcanvas" aria-controls="carritoOffcanvas">
+                        <i class="bi bi-cart3 fs-4"></i>
+                        <span id="badgeCarrito" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none" style="font-size: 0.7rem; padding: 0.35em 0.65em;">0</span>
+                    </a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#modalReserva">Reservas</a></li>
+                <li class="nav-item dropdown ms-lg-3">
+                    <a class="nav-link dropdown-toggle text-white fw-bold" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Hola, Santiago
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end shadow">
+                        <li><a class="dropdown-item" href="perfil.html">Perfil</a></li>
+                        <li><a class="dropdown-item" href="pedidos.html">Mis Pedidos</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item text-danger fw-bold" href="login.html">Cerrar Sesión</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="bg-dark text-white text-center py-5 position-relative" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80'); background-size: cover; background-position: center;">
+    <div class="position-absolute top-0 start-0 w-100 h-100" style="background-color: rgba(0, 0, 0, 0.6);"></div>
+    <div class="container position-relative z-1 py-4">
+        <h1 class="display-4 fw-bold">Contacto</h1>
+        <p class="lead">¿Tienes alguna duda o comentario? ¡Nos encantará saber de ti!</p>
+    </div>
+</header>
+
+<main class="container my-5 page-enter">
+    <div class="row g-5">
+        <article class="col-lg-8">
+            <h2 class="color-primary fw-bold mb-4">Escríbenos</h2>
+            <form>
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <label class="form-label text-muted small">Nombre</label>
+                        <input type="text" class="form-control bg-light border-0 py-2" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label text-muted small">Apellido</label>
+                        <input type="text" class="form-control bg-light border-0 py-2" required>
+                    </div>
+                </div>
+
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <label class="form-label text-muted small">Email</label>
+                        <input type="email" class="form-control bg-light border-0 py-2" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label text-muted small">Teléfono</label>
+                        <input type="tel" class="form-control bg-light border-0 py-2" required>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label text-muted small">Mensaje</label>
+                    <textarea class="form-control bg-light border-0 py-2" rows="5" required></textarea>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label text-muted small mb-3">Selecciona tu medio preferido de contacto</label>
+                    <div class="d-flex gap-4">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="medioContacto" id="medioEmail" checked>
+                            <label class="form-check-label text-muted" for="medioEmail"><i class="bi bi-envelope me-1"></i> Email</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="medioContacto" id="medioWhatsApp">
+                            <label class="form-check-label text-muted" for="medioWhatsApp"><i class="bi bi-whatsapp me-1"></i> WhatsApp</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="medioContacto" id="medioTelefono">
+                            <label class="form-check-label text-muted" for="medioTelefono"><i class="bi bi-telephone me-1"></i> Teléfono</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <small class="text-muted">Al enviar estás aceptando nuestras políticas de privacidad descritas en nuestro <a href="#" class="color-primary fw-bold text-decoration-none">aviso de privacidad</a>.</small>
+                </div>
+
+                <button type="submit" class="btn btn-custom px-5 py-2 fw-bold">Enviar Mensaje</button>
+            </form>
+        </article>
+
+        <aside class="col-lg-4">
+            <div class="card border-0 shadow-lg text-white h-100" style="background-color: #1a202c;">
+                <div class="card-body p-4 p-lg-5">
+                    <h3 class="fw-bold mb-4 border-bottom border-secondary pb-3 fs-4">Información de contacto</h3>
+                    
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-4 d-flex">
+                            <i class="bi bi-clock text-white me-3 mt-1 fs-5"></i>
+                            <div>
+                                <strong class="d-block mb-1 opacity-75">Horario</strong>
+                                <span>Lunes a Domingo: 11:00 a 23:00 hrs</span>
+                            </div>
+                        </li>
+                        <li class="mb-4 d-flex">
+                            <i class="bi bi-envelope text-white me-3 mt-1 fs-5"></i>
+                            <div>
+                                <strong class="d-block mb-1 opacity-75">Email</strong>
+                                <span>contacto@saborazul.com</span>
+                            </div>
+                        </li>
+                        <li class="mb-4 d-flex">
+                            <i class="bi bi-telephone text-white me-3 mt-1 fs-5"></i>
+                            <div>
+                                <strong class="d-block mb-1 opacity-75">Teléfono</strong>
+                                <span>(+52) 951 140 5458</span>
+                            </div>
+                        </li>
+                        <li class="d-flex">
+                            <i class="bi bi-geo-alt text-white me-3 mt-1 fs-5"></i>
+                            <div>
+                                <strong class="d-block mb-1 opacity-75">Dirección</strong>
+                                <span>Centro Histórico<br>Oaxaca de Juárez, Oax.<br>C.P. 68000</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="carritoOffcanvas" aria-labelledby="carritoOffcanvasLabel">
+    <div class="offcanvas-header bg-light border-bottom">
+        <h5 class="offcanvas-title fw-bold color-primary" id="carritoOffcanvasLabel"><i class="bi bi-cart3 me-2"></i>Tu Orden</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+        <div id="contenedorItemsCarrito" class="flex-grow-1 overflow-auto">
+            <div class="text-center text-muted mt-5"><i class="bi bi-cart-x fs-1 opacity-50"></i><p class="mt-2">Tu carrito está vacío.</p></div>
+        </div>
+        <div class="border-top pt-3 mt-3">
+            <div class="d-flex justify-content-between fw-bold fs-5 mb-3 color-primary"><span>Total:</span><span id="totalCarrito">$0.00</span></div>
+            <button class="btn btn-custom w-100 fw-bold py-2" id="btnProcesarPago" disabled>Procesar Pago</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalReserva" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg">
+            <div class="modal-header bg-primary-custom text-white">
+                <h5 class="modal-title fw-bold"><i class="bi bi-calendar-check me-2"></i>Reservar Mesa</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <form>
+                    <div class="mb-3"><label class="form-label fw-bold color-primary small">Nombre completo</label><input type="text" class="form-control" required></div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6"><label class="form-label fw-bold color-primary small">Teléfono</label><input type="tel" class="form-control" required></div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold color-primary small">Personas</label>
+                            <select class="form-select" required><option value="2">2 personas</option></select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-custom w-100 py-2 fw-bold fs-6">Confirmar Reserva</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // Lógica básica del carrito para que la burbuja funcione si navegas aquí
+    let carrito = [];
+    function actualizarCarritoUI() {
+        const totalItems = carrito.reduce((sum, item) => sum + item.cantidad, 0);
+        const badge = document.getElementById('badgeCarrito');
+        if(badge) {
+            badge.textContent = totalItems;
+            totalItems > 0 ? badge.classList.remove('d-none') : badge.classList.add('d-none');
+        }
+    }
+</script>
+</body>
+</html>

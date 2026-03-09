@@ -167,5 +167,18 @@ body {
 }
 
 .offcanvas {
-    z-index: 10500 !important;
+    z-index: 10500 !important; 
+}
+
+
+.col-lg-8 form .form-control {
+    background-color: #f1f3f5 !important; 
+    border: 1px solid #ced4da !important; 
+    color: #495057 !important;           
+}
+
+.col-lg-8 form .form-control:focus {
+    background-color: #ffffff !important;
+    border-color: #80bdff !important;   
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25) !important; 
 }
